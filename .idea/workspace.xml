@@ -4,11 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="dc98eb60-c67a-4139-8f2e-1b60814cb0b6" name="更改" comment="2026-11-17-19-59">
-      <change afterPath="$PROJECT_DIR$/ch02_nn_base/2_digit_recognizer.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ch02_nn_base/2_digit_recognizer_batch.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-    </list>
+    <list default="true" id="dc98eb60-c67a-4139-8f2e-1b60814cb0b6" name="更改" comment="2026-11-19-16-39" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -56,26 +52,30 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Notification.DisplayName-DoNotAsk-Vcs Important Messages": "VCS 重要消息",
-    "Notification.DoNotAsk-Vcs Important Messages": "true",
-    "Python.1_simple_network_forward.executor": "Run",
-    "Python.2_digit_recognizer.executor": "Run",
-    "Python.functions.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "git-widget-placeholder": "master",
-    "ignore.virus.scanning.warn.message": "true",
-    "last_opened_file_path": "D:/尚硅谷AI开发/尚硅谷大模型线26年5月结课/09_尚硅谷AI大模型之深度学习/2.资料/dl_tutorial/ch02_nn_base",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "preferences.keymap",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Notification.DisplayName-DoNotAsk-Vcs Important Messages&quot;: &quot;VCS 重要消息&quot;,
+    &quot;Notification.DoNotAsk-Vcs Important Messages&quot;: &quot;true&quot;,
+    &quot;Python.1_simple_network_forward.executor&quot;: &quot;Run&quot;,
+    &quot;Python.2_digit_recognizer.executor&quot;: &quot;Run&quot;,
+    &quot;Python.2_digit_recognizer_batch.executor&quot;: &quot;Run&quot;,
+    &quot;Python.2_simple_net_gradient.executor&quot;: &quot;Run&quot;,
+    &quot;Python.3_digit_recognizer_batch.executor&quot;: &quot;Run&quot;,
+    &quot;Python.functions.executor&quot;: &quot;Run&quot;,
+    &quot;Python.gradient.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/尚硅谷AI开发/尚硅谷大模型线26年5月结课/09_尚硅谷AI大模型之深度学习/2.资料/dl_tutorial/ch02_nn_base&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.keymap&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="D:\尚硅谷AI开发\尚硅谷大模型线26年5月结课\09_尚硅谷AI大模型之深度学习\2.资料\dl_tutorial\ch02_nn_base" />
@@ -103,7 +103,10 @@
       <workItem from="1794918655325" duration="1275000" />
       <workItem from="1794920318999" duration="408000" />
       <workItem from="1794921060267" duration="1834000" />
-      <workItem from="1794987601113" duration="5037000" />
+      <workItem from="1794987601113" duration="8801000" />
+      <workItem from="1795007764108" duration="1743000" />
+      <workItem from="1795009589449" duration="6430000" />
+      <workItem from="1795076374718" duration="1447000" />
     </task>
     <task id="LOCAL-00001" summary="2026-11-17-19-59">
       <option name="closed" value="true" />
@@ -113,19 +116,93 @@
       <option name="project" value="LOCAL" />
       <updated>1794921692903</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="2026-11-18-17-35">
+      <option name="closed" value="true" />
+      <created>1794994560502</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1794994560502</updated>
+    </task>
+    <task id="LOCAL-00003" summary="2026-11-18-17-35">
+      <option name="closed" value="true" />
+      <created>1794994579261</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1794994579261</updated>
+    </task>
+    <task id="LOCAL-00004" summary="2026-11-18-18-07">
+      <option name="closed" value="true" />
+      <created>1794996442760</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1794996442760</updated>
+    </task>
+    <task id="LOCAL-00005" summary="2026-11-18-18-07">
+      <option name="closed" value="true" />
+      <created>1795006802411</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1795006802411</updated>
+    </task>
+    <task id="LOCAL-00006" summary="2026-11-18-18-07">
+      <option name="closed" value="true" />
+      <created>1795006839337</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1795006839337</updated>
+    </task>
+    <task id="LOCAL-00007" summary="2026-11-18-18-07">
+      <option name="closed" value="true" />
+      <created>1795008871871</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1795008871871</updated>
+    </task>
+    <task id="LOCAL-00008" summary="2026-11-19-16-39">
+      <option name="closed" value="true" />
+      <created>1795077558411</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1795077558411</updated>
+    </task>
+    <option name="localTasksCounter" value="9" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
   </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="2026-11-17-19-59" />
-    <option name="LAST_COMMIT_MESSAGE" value="2026-11-17-19-59" />
+    <MESSAGE value="2026-11-18-17-35" />
+    <MESSAGE value="2026-11-18-18-07" />
+    <MESSAGE value="2026-11-19-16-39" />
+    <option name="LAST_COMMIT_MESSAGE" value="2026-11-19-16-39" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/dl_tutorial$2_digit_recognizer_batch.coverage" NAME="2_digit_recognizer_batch 覆盖结果" MODIFIED="1794994501683" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/ch02_nn_base" />
     <SUITE FILE_PATH="coverage/dl_tutorial$2_digit_recognizer.coverage" NAME="2_digit_recognizer 覆盖结果" MODIFIED="1794991876498" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/ch02_nn_base" />
     <SUITE FILE_PATH="coverage/dl_tutorial$functions.coverage" NAME="functions 覆盖结果" MODIFIED="1794905150931" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/common" />
     <SUITE FILE_PATH="coverage/dl_tutorial$1_simple_network_forward.coverage" NAME="1_simple_network_forward 覆盖结果" MODIFIED="1794908132272" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/ch02_nn_base" />
+    <SUITE FILE_PATH="coverage/dl_tutorial$3_digit_recognizer_batch.coverage" NAME="3_digit_recognizer_batch 覆盖结果" MODIFIED="1794994531312" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/ch02_nn_base" />
+    <SUITE FILE_PATH="coverage/dl_tutorial$gradient.coverage" NAME="gradient 覆盖结果" MODIFIED="1795054673001" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/common" />
+    <SUITE FILE_PATH="coverage/dl_tutorial$2_simple_net_gradient.coverage" NAME="2_simple_net_gradient 覆盖结果" MODIFIED="1795054782698" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/ch03_train" />
   </component>
 </project>
