@@ -37,8 +37,8 @@ def numercial_gradient(f,X):
         for i,x in enumerate(X):
             grad[i] = _numerical_gradient(f,x)
         return grad
-    # 梯度下降法
-    def gradient_descent(f,int_x,lr=0.01,iterations=100):
+# 梯度下降法
+def gradient_descent(f,int_x,lr=0.01,iterations=100):
         x = int_x
         x_history = [] # 记录参数x变化轨迹
         #循环迭代
