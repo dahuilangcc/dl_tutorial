@@ -2,9 +2,9 @@ import torch
 import matplotlib.pyplot as plt
 
 # 定义数据
-x = torch.linspace(-10, 10, 1000,requires_grad=True)
-# y = x.sigmoid()
-y = torch.sigmoid(x)
+x = torch.linspace(-5, 5, 1000,requires_grad=True) #requires_grad=True 是关键开关：告诉 PyTorch 追踪后续对 x 做的所有数学运算，以便之后自动求导。
+# y = x.tanh()
+y = torch.tanh(x)#对100个点逐一计算 Sigmoid函数
 #利用反向传播计算梯度，得到导数值
 y.sum().backward()
 #画图
@@ -12,7 +12,7 @@ fig, ax = plt.subplots(1,2,figsize=(12,5))
 
 #1.原函数
 ax[0].plot(x.data,y.data,color = 'purple')
-ax[0].set_title('sigmoid(x)')
+ax[0].set_title('tanh(x)')
 # 画出参考线
 ax[0].axhline(0.5,color='gray',alpha=0.7,linewidth=1)
 ax[0].axhline(1.0,color='gray',alpha=0.7,linewidth=1)
@@ -23,7 +23,7 @@ ax[0].spines['left'].set_position('zero')
 ax[0].spines['bottom'].set_position('zero')
 #2.导函数
 ax[1].plot(x.data,x.grad,color = 'purple')
-ax[1].set_title("sigmoid(x)'")
+ax[1].set_title("tanh(x)'")
 ax[1].spines['top'].set_visible(False)
 ax[1].spines['right'].set_visible(False)
 ax[1].spines['left'].set_position('zero')
