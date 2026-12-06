@@ -11,7 +11,7 @@ class Model(nn.Module):
         self.out = nn.Linear(4,2)
         # 参数初始化
         nn.init.xavier_normal_(self.linear1.weight)
-        nn.init.kaiming_normal(self.linear1.weight)
+        nn.init.kaiming_normal_(self.linear2.weight)
     def forward(self, x):
         #第一层传播
         x = self.linear1(x)
